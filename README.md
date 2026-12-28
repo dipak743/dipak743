@@ -1,16 +1,43 @@
 ## Hi there 👋
 
-<!--
-**dipak743/dipak743** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# Hi, I'm Dipak 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Computer Science Engineering Graduate | Aspiring Data Analyst
+
+I'm a Computer Science Engineering graduate interested in Data Science, Data Analytics, and software development.
+
+Currently, I'm learning Python libraries and developing practical skills in data analysis.
+
+### 🌱 Currently Learning
+- Python
+- NumPy
+- Pandas
+- Data Analysis
+- Machine Learning (upcoming)
+
+### 💻 Technical Skills
+- **Programming:** Python, JavaScript, Java
+- **Data Science:** NumPy, Pandas
+- **Web Development:** React, HTML, CSS
+- **Tools:** Git, GitHub
+
+### 🚀 Projects
+- Netflix Clone
+- Weather Application
+- QR Code Generator
+- E-commerce Application
+
+### 🎯 My Goals
+- Strengthen my Data Science fundamentals.
+- Work with real-world datasets.
+- Build practical Data Analytics projects.
+- Gain professional experience in the technology field.
+
+### 📫 Connect With Me
+- LinkedIn: [www.linkedin.com/in/dipak-shahu-12b459250]
+- GitHub: [github.com/dipak743](https://github.com/dipak743)
+
+---
+*Always learning, building, and improving.*
+
